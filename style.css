@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    background-color: white;
+    font-family: 'Segoe UI';
+}
+
+.header-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: #3f5ea8;
+    
+}
+/* NAVIGASI */
+.navigasi{
+    width: 95%;
+    height: 70px;
+    background: #113887;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    box-sizing: border-box;
+    border-radius: 50px;
+    position: fixed;
+    left: 2.5%;
+    top: 10px;
+    
+}
+
+.logo h2{
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.menu ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.menu ul li{
+    list-style: none;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover{
+    color: #a8edf5;
+}
+
+/* Tombol Selengkapnya */
+.btn-menu{
+    background: #a8edf5;
+    color: #1d2f5f !important;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+
+}
+
+
+.btn-menu:hover{
+    background: white;
+}
+
+.banner {
+    background-color: #3f5ea8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 17px;
+    padding: 90px 0px 30px 50px;
+    border-radius: 0px 0px 50px 50px;
+}
+
+.banner img {
+    height: 150px;
+    border-radius: 100px;
+    border: 5px white solid;
+}
+
+.banner button {
+    background-color: rgb(249, 249, 73);
+    color: #316fff;
+    padding: 10px 50px;
+    border: none;
+    border-radius: 100px;
+    font-weight: bold;
+}
+.banner button:hover {
+    background-color: darkslateblue;
+    cursor: pointer;
+    color: #ffd84d;
+    border: 1px solid white;
+}/* text dinamis */
+
+.banner h1 span::before {
+    content: "";
+    animation: gerak infinite 2s ease;
+    font-size: 70px;
+
+}
+
+@keyframes gerak {
+    0% {
+        content: "Selamat Datang!";
+    }
+    50% {
+        content: "Saya Lisa";
+    }
+    100% {
+        content: "Terimakasih Sudah Mampir";
+    }
+}
+
+.tentang {
+    width: 85%;
+    margin: 90px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+.gambar img {
+    width: 170px;
+    border-radius: 100%;
+    position: relative;
+    top: 65px;
+
+}
+.isi h1 {
+    margin-bottom: 20px;
+    color: #1d2f5f;
+}
+.isi p{
+    line-height: 30px;
+}
+.box-pendidikan h1 {
+    color: #00256d;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.box-pendidikan {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-bottom: 130px;
+    flex-wrap: wrap;
+    text-align: center;
+    color: rgb(29, 10, 72);
+    margin-top: 90px;
+    align-content: center;
+    
+}
+.box-pendidikan h3, p {
+    margin-top: 10px;
+    margin-bottom: 13px;
+    padding: 0px 20px;
+}
+.box-kiri, .box-tengah, .box-kanan {
+    width: 340px;
+    height: 380px;
+    background: aliceblue;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.box-kiri:hover, .box-tengah:hover, .box-kanan:hover {
+    background-color: #5168ac;
+    color: azure;
+}
+
+.box-pendidikan h3, p {
+    margin-top: 10px;
+    margin-bottom: 13px;
+    padding: 0px 20px;
+}
+.box-softskill h1 {
+    color: #00256d;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.box-softskill {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-bottom: 0px;
+    flex-wrap: wrap;
+    text-align: center;
+    color: rgb(29, 10, 72);
+    margin-top: 90px;
+    align-content: center;
+}
+
+.box-kontak{
+    width:90%;
+    margin:70px auto;
+    background:#234b85;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    color:white;
+}
+
+/* Kontak */
+.kontak {
+    width: 90%;
+    margin: 100px auto 0;
+    background: #3f5ea8;
+    border-radius: 20px;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.kontak-kiri {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.kontak-kiri img {
+    width: 70px;
+}
+
+.kontak-text h2 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+.kontak-text p {
+    color: #ffd84d;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 5px 0 0;
+}
+
+.kontak-kanan .btn-kontak {
+    background: #b9ecef;
+    color: #2d3d73;
+    padding: 12px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+.btn-kontak:hover {
+    background: white;
+}
+.footer {
+    background-color: #234b85;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 5px 0;
+   
+}
